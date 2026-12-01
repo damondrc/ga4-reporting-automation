@@ -1,6 +1,6 @@
 step,eventName,eventCount,pctOfPrevious,pctOfEntry
-1. Viewed plans,view_item_list,144.0,1.0,1.0
-2. Selected a plan,select_item,0.0,0.0,0.0
-3. Started signup,begin_checkout,116.0,0.0,0.8055555555555556
-4. Created account,sign_up,60.0,0.5172413793103449,0.4166666666666667
-5. Converted,purchase,60.0,1.0,0.4166666666666667
+1. Viewed plans,view_item_list,136.0,1.0,1.0
+2. Selected a plan,select_item,6.0,0.04411764705882353,0.04411764705882353
+3. Started signup,begin_checkout,104.0,17.333333333333332,0.7647058823529411
+4. Created account,sign_up,59.0,0.5673076923076923,0.4338235294117647
+5. Converted,purchase,59.0,1.0,0.4338235294117647
