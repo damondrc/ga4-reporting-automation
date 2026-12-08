@@ -1,3 +1,4 @@
 sessionSource,sessionMedium,sessions,totalUsers
-traffic-sim,synthetic,135.0,135.0
-github.com,referral,2.0,1.0
+traffic-sim,synthetic,158.0,158.0
+github.com,referral,3.0,1.0
+(direct),(none),1.0,1.0
